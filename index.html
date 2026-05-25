@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى نور ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Marhey:wght@400;600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="أغنية _ولا أي كلام_ .. بمناسبة تنظيم مصر  لـ كأس أمم أفريقيا(MP3_160K).mp3" type="audio/mpeg">
+    </audio>
+    <button id="music-btn" class="glass-btn">🎵 تشغيل الموسيقى</button>
+
+    <div id="loader">
+        <div class="heart-beat">❤️</div>
+    </div>
+
+    <div id="background-effects"></div>
+
+    <main id="main-content" class="hidden">
+        
+        <section class="hero">
+            <img src="Screenshot 2026-05-25 041311.png" alt="صورة نور" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin: 0 auto 15px auto; display: block; border: 3px solid rgba(255, 255, 255, 0.5); box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);">
+            <h1 class="title">إلى نور ✨</h1>
+            <p class="subtitle">في ناس بتعدي في حياتنا عادي… وانتي من الناس اللي خلت الأيام ألطف بكتير 🤍</p>
+            <button id="open-modal-btn" class="glass-btn primary-btn">اضغطي هنا</button>
+            <div class="scroll-indicator" id="scroll-arrow">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </div>
+        </section>
+
+        <section class="reasons">
+            <h2 class="section-title">حاجات بحبها في نور</h2>
+            <div class="cards-container">
+                <div class="glass-card reveal">ضحكتها ✨</div>
+                <div class="glass-card reveal" style="transition-delay: 0.1s;">طريقة كلامها 💬</div>
+                <div class="glass-card reveal" style="transition-delay: 0.2s;">وجودها المريح 🌸</div>
+                <div class="glass-card reveal" style="transition-delay: 0.3s;">تفاصيلها الصغيرة 🦋</div>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <h2 class="section-title">ذكرياتنا</h2>
+            <div class="polaroid-container">
+                <div class="polaroid reveal" style="--rot: -5deg;">
+                    <div class="photo img-1" style="background-image: url('20260123_134715.jpg'); background-size: cover; background-position: center;"></div>
+                    <div class="caption">أول مرة ✨</div>
+                </div>
+                <div class="polaroid reveal" style="--rot: 3deg; transition-delay: 0.1s;">
+                    <div class="photo img-2"></div>
+                    <div class="caption">ضحكتنا 🤍</div>
+                </div>
+                <div class="polaroid reveal" style="--rot: -3deg; transition-delay: 0.2s;">
+                    <div class="photo img-3"></div>
+                    <div class="caption">أيامنا الحلوة 🌸</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="timer-section reveal">
+            <h2 class="section-title">وقتنا مع بعض</h2>
+            <div class="glass-card timer-card">
+                <div id="timer">
+                    <div class="time-box"><span id="days">0</span><small>أيام</small></div>
+                    <div class="time-box"><span id="hours">0</span><small>ساعات</small></div>
+                    <div class="time-box"><span id="minutes">0</span><small>دقائق</small></div>
+                    <div class="time-box"><span id="seconds">0</span><small>ثواني</small></div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <a href="https://wa.me/201022232058?text=شكرًا على كل حاجة بتعملها عشاني.. بجد فرحتني أوي بالمفاجأة دي 🤍✨" class="glass-btn primary-btn send-message-btn" target="_blank" rel="noopener noreferrer">
+                ابعتيلي رسالة 💌
+            </a>
+            <p>Made with love for Noor 💌</p>
+        </footer>
+    </main>
+
+    <div id="message-modal" class="modal">
+        <span class="close-btn">&times;</span>
+        <div class="modal-content envelope-modal">
+            <div class="envelope-container" id="envelope">
+                <div class="envelope-back"></div>
+                <div class="letter" id="letter">
+                    <h3 class="handwriting" id="typing-title"></h3>
+                    <p class="handwriting" id="typing-text"></p>
+                </div>
+                <div class="envelope-front"></div>
+                <div class="envelope-flap" id="flap"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
